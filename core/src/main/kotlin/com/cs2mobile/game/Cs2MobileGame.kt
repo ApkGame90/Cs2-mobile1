@@ -384,6 +384,28 @@ class Cs2MobileGame : ApplicationAdapter(), InputProcessor {
         return true
     }
 
+override fun touchCancelled(
+    screenX: Int,
+    screenY: Int,
+    pointer: Int,
+    button: Int
+): Boolean {
+    if (pointer == leftPointer) {
+        leftPointer = -1
+        joyX = 0f
+        joyY = 0f
+    }
+
+    if (pointer == lookPointer) lookPointer = -1
+
+    if (pointer == firePointer) {
+        firePointer = -1
+        firing = false
+    }
+
+    return true
+ }
+
     override fun keyDown(keycode: Int): Boolean {
         when (keycode) {
             Input.Keys.R -> weapon.reload()
