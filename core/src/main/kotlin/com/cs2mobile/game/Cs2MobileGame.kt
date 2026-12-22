@@ -153,8 +153,8 @@ class Cs2MobileGame : ApplicationAdapter(), InputProcessor {
         // T spawn
         wall(-5f, 13f, 0.8f, 10f, 3f)
         wall(5f, 13f, 0.8f, 10f, 3f)
-        makeBox(0f, 0.55f, 10f, 2.2f, 1.1f, 1.2f, Color(0.39f, 0.28f, 0.19f))
-        makeBox(3f, 0.45f, 16f, 1.4f, 0.9f, 1.4f, Color(0.38f, 0.27f, 0.18f))
+        makeBox(0f, 0.55f, 10f, 2.2f, 1.1f, 1.2f, Color(0.39f, 0.28f, 0.19f, 1f))
+        makeBox(3f, 0.45f, 16f, 1.4f, 0.9f, 1.4f, Color(0.38f, 0.27f, 0.18f, 1f))
     }
 
     private fun spawnTargets() {
